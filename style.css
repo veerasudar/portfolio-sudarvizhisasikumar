@@ -411,6 +411,10 @@ transform: translateY(0);
     .portfolio-container{
         grid-template-columns: 1fr;
     }
+    .about-img img{
+        width:70vw ;
+        margin-left: 30px;
+    }
 }
 @media (max-width: 450px){
     html{
@@ -420,6 +424,7 @@ transform: translateY(0);
         width: 100%;
     }
 }
+
 @media (max-width: 365px){
     
     .home-image img{
