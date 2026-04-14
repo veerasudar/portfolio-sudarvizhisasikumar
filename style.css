@@ -74,7 +74,7 @@ section{
     align-items: center;
 }
 .home-image img{
-   width: 35vw;
+   width: 28vw;
    border-radius: 15px;
    animation: floatImage 4s ease-in-out infinite;
 
